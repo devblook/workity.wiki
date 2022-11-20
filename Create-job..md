@@ -1,3 +1,5 @@
+To create a format, put the file in /jobs folder
+
 This is the file format.
 
 <pre>
