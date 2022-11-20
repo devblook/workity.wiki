@@ -1,4 +1,4 @@
 Format:
 
 ### Config:
-* Type format
+*[Event types](https://github.com/devblook/workity/wiki/Event-types)
