@@ -1,5 +1,7 @@
+This is the file format.
+
 <pre>
-# Crafter job
+
 job:
   name: "Job name"
   type: PLAYER_BREAK_BLOCK
